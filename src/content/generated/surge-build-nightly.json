@@ -1,10 +1,16 @@
 {
-    "build_time": "2026-12-07T18:08:35.26291524",
+    "build_time": "2026-12-07T23:02:01.943521926",
     "data": {},
-    "latest_commit": "68356bc",
+    "latest_commit": "4172b44",
     "name": "surge-xt",
     "project_repo": "https://github.com/surge-synthesizer/surge",
     "recent_commits": [
+        {
+            "author": "EvilDragon",
+            "commit": "4172b44",
+            "date": "2026-12-07T23:04:06+01:00",
+            "message": "Tell the host when non-parameter state changes (#8673)"
+        },
         {
             "author": "John Sides",
             "commit": "68356bc",
@@ -28,19 +34,13 @@
             "commit": "44a7cbb",
             "date": "2026-11-29T19:38:39+01:00",
             "message": "Update JUCE fork (stuck border drag on Linux) (#8672)"
-        },
-        {
-            "author": "Matthew Whitaker",
-            "commit": "223f049",
-            "date": "2026-11-26T20:59:47-05:00",
-            "message": "Say when the patch has unsaved edits to screen readers (#8664)"
         }
     ],
     "releases": {
-        "linux64": "https://github.com/surge-synthesizer/surge/releases/download/Nightly/surge-xt-linux-x64-NIGHTLY-2026-12-07-68356bc.deb",
-        "macos": "https://github.com/surge-synthesizer/surge/releases/download/Nightly/surge-xt-macOS-NIGHTLY-2026-12-07-68356bc.dmg",
-        "win64": "https://github.com/surge-synthesizer/surge/releases/download/Nightly/surge-xt-win64-NIGHTLY-2026-12-07-68356bc-setup.exe",
-        "win64zip": "https://github.com/surge-synthesizer/surge/releases/download/Nightly/surge-xt-win64-NIGHTLY-2026-12-07-68356bc-pluginsonly.zip"
+        "linux64": "https://github.com/surge-synthesizer/surge/releases/download/Nightly/surge-xt-linux-x64-NIGHTLY-2026-12-07-4172b44.deb",
+        "macos": "https://github.com/surge-synthesizer/surge/releases/download/Nightly/surge-xt-macOS-NIGHTLY-2026-12-07-4172b44.dmg",
+        "win64": "https://github.com/surge-synthesizer/surge/releases/download/Nightly/surge-xt-win64-NIGHTLY-2026-12-07-4172b44-setup.exe",
+        "win64zip": "https://github.com/surge-synthesizer/surge/releases/download/Nightly/surge-xt-win64-NIGHTLY-2026-12-07-4172b44-pluginsonly.zip"
     },
-    "version": "NIGHTLY-2026-12-07-68356bc"
+    "version": "NIGHTLY-2026-12-07-4172b44"
 }
