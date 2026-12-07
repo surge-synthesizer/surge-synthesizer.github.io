@@ -1,10 +1,16 @@
 {
-    "build_time": "2026-12-07T15:04:01.721841707",
+    "build_time": "2026-12-07T18:08:35.26291524",
     "data": {},
-    "latest_commit": "36cf4ce",
+    "latest_commit": "68356bc",
     "name": "surge-xt",
     "project_repo": "https://github.com/surge-synthesizer/surge",
     "recent_commits": [
+        {
+            "author": "John Sides",
+            "commit": "68356bc",
+            "date": "2026-12-07T11:07:08-05:00",
+            "message": "Pool Twist oscillator memory so starting and ending a note doesn't allocate (#8674)"
+        },
         {
             "author": "Paul",
             "commit": "36cf4ce",
@@ -28,19 +34,13 @@
             "commit": "223f049",
             "date": "2026-11-26T20:59:47-05:00",
             "message": "Say when the patch has unsaved edits to screen readers (#8664)"
-        },
-        {
-            "author": "Matthew Whitaker",
-            "commit": "ffbcb65",
-            "date": "2026-11-26T20:59:31-05:00",
-            "message": "Make slider changes made through the accessibility API undoable (#8665)"
         }
     ],
     "releases": {
-        "linux64": "https://github.com/surge-synthesizer/surge/releases/download/Nightly/surge-xt-linux-x64-NIGHTLY-2026-12-07-36cf4ce.deb",
-        "macos": "https://github.com/surge-synthesizer/surge/releases/download/Nightly/surge-xt-macOS-NIGHTLY-2026-12-07-36cf4ce.dmg",
-        "win64": "https://github.com/surge-synthesizer/surge/releases/download/Nightly/surge-xt-win64-NIGHTLY-2026-12-07-36cf4ce-setup.exe",
-        "win64zip": "https://github.com/surge-synthesizer/surge/releases/download/Nightly/surge-xt-win64-NIGHTLY-2026-12-07-36cf4ce-pluginsonly.zip"
+        "linux64": "https://github.com/surge-synthesizer/surge/releases/download/Nightly/surge-xt-linux-x64-NIGHTLY-2026-12-07-68356bc.deb",
+        "macos": "https://github.com/surge-synthesizer/surge/releases/download/Nightly/surge-xt-macOS-NIGHTLY-2026-12-07-68356bc.dmg",
+        "win64": "https://github.com/surge-synthesizer/surge/releases/download/Nightly/surge-xt-win64-NIGHTLY-2026-12-07-68356bc-setup.exe",
+        "win64zip": "https://github.com/surge-synthesizer/surge/releases/download/Nightly/surge-xt-win64-NIGHTLY-2026-12-07-68356bc-pluginsonly.zip"
     },
-    "version": "NIGHTLY-2026-12-07-36cf4ce"
+    "version": "NIGHTLY-2026-12-07-68356bc"
 }
