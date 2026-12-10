@@ -1,10 +1,16 @@
 {
-    "build_time": "2026-12-10T00:59:22.876362857",
+    "build_time": "2026-12-10T15:10:04.562404549",
     "data": {},
-    "latest_commit": "92beb08",
+    "latest_commit": "9493d3c",
     "name": "surge-xt",
     "project_repo": "https://github.com/surge-synthesizer/surge",
     "recent_commits": [
+        {
+            "author": "Paul",
+            "commit": "9493d3c",
+            "date": "2026-12-10T09:15:53-05:00",
+            "message": "Harden under invalid xml (#8681)"
+        },
         {
             "author": "Paul",
             "commit": "92beb08",
@@ -28,19 +34,13 @@
             "commit": "68356bc",
             "date": "2026-12-07T11:07:08-05:00",
             "message": "Pool Twist oscillator memory so starting and ending a note doesn't allocate (#8674)"
-        },
-        {
-            "author": "Paul",
-            "commit": "36cf4ce",
-            "date": "2026-12-07T09:08:47-05:00",
-            "message": "Let the SSE complex multiply test tolerate fused multiply-add rounding (#8677)"
         }
     ],
     "releases": {
-        "linux64": "https://github.com/surge-synthesizer/surge/releases/download/Nightly/surge-xt-linux-x64-NIGHTLY-2026-12-10-92beb08.deb",
-        "macos": "https://github.com/surge-synthesizer/surge/releases/download/Nightly/surge-xt-macOS-NIGHTLY-2026-12-10-92beb08.dmg",
-        "win64": "https://github.com/surge-synthesizer/surge/releases/download/Nightly/surge-xt-win64-NIGHTLY-2026-12-10-92beb08-setup.exe",
-        "win64zip": "https://github.com/surge-synthesizer/surge/releases/download/Nightly/surge-xt-win64-NIGHTLY-2026-12-10-92beb08-pluginsonly.zip"
+        "linux64": "https://github.com/surge-synthesizer/surge/releases/download/Nightly/surge-xt-linux-x64-NIGHTLY-2026-12-10-9493d3c.deb",
+        "macos": "https://github.com/surge-synthesizer/surge/releases/download/Nightly/surge-xt-macOS-NIGHTLY-2026-12-10-9493d3c.dmg",
+        "win64": "https://github.com/surge-synthesizer/surge/releases/download/Nightly/surge-xt-win64-NIGHTLY-2026-12-10-9493d3c-setup.exe",
+        "win64zip": "https://github.com/surge-synthesizer/surge/releases/download/Nightly/surge-xt-win64-NIGHTLY-2026-12-10-9493d3c-pluginsonly.zip"
     },
-    "version": "NIGHTLY-2026-12-10-92beb08"
+    "version": "NIGHTLY-2026-12-10-9493d3c"
 }
