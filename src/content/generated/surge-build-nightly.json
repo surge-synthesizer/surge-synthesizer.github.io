@@ -1,46 +1,46 @@
 {
-    "build_time": "2026-12-10T15:10:04.562404549",
+    "build_time": "2026-12-10T22:16:55.040015023",
     "data": {},
-    "latest_commit": "9493d3c",
+    "latest_commit": "269b0c1",
     "name": "surge-xt",
     "project_repo": "https://github.com/surge-synthesizer/surge",
     "recent_commits": [
         {
-            "author": "Paul",
-            "commit": "9493d3c",
-            "date": "2026-12-10T09:15:53-05:00",
-            "message": "Harden under invalid xml (#8681)"
+            "author": "Paul Walker",
+            "commit": "269b0c1",
+            "date": "2026-12-10T15:54:32-05:00",
+            "message": "Pick up the clang-cl fix for JUCE's PNG loader"
         },
         {
-            "author": "Paul",
-            "commit": "92beb08",
-            "date": "2026-12-09T19:10:52-05:00",
-            "message": "Build releases from v1.2.3 tags on the surge repo (#8680)"
+            "author": "Paul Walker",
+            "commit": "1ef6f61",
+            "date": "2026-12-10T15:17:42-05:00",
+            "message": "Target Windows 10 in the Windows builds"
         },
         {
-            "author": "EvilDragon",
-            "commit": "3c756b7",
-            "date": "2026-12-09T01:26:23+01:00",
-            "message": "Point the About screen's Discord link at the #introduction invite (#8678)"
+            "author": "Paul Walker",
+            "commit": "7b5e05d",
+            "date": "2026-12-10T15:04:00-05:00",
+            "message": "Use JUCE's float display bounds where they exist"
         },
         {
-            "author": "EvilDragon",
-            "commit": "4172b44",
-            "date": "2026-12-07T23:04:06+01:00",
-            "message": "Tell the host when non-parameter state changes (#8673)"
+            "author": "Paul Walker",
+            "commit": "437ca21",
+            "date": "2026-12-10T14:51:51-05:00",
+            "message": "Stop TinyXML reading past a truncated UTF-8 sequence"
         },
         {
-            "author": "John Sides",
-            "commit": "68356bc",
-            "date": "2026-12-07T11:07:08-05:00",
-            "message": "Pool Twist oscillator memory so starting and ending a note doesn't allocate (#8674)"
+            "author": "Paul Walker",
+            "commit": "f3e0773",
+            "date": "2026-12-10T14:37:50-05:00",
+            "message": "Bound MSEG segments and modes read from patches"
         }
     ],
     "releases": {
-        "linux64": "https://github.com/surge-synthesizer/surge/releases/download/Nightly/surge-xt-linux-x64-NIGHTLY-2026-12-10-9493d3c.deb",
-        "macos": "https://github.com/surge-synthesizer/surge/releases/download/Nightly/surge-xt-macOS-NIGHTLY-2026-12-10-9493d3c.dmg",
-        "win64": "https://github.com/surge-synthesizer/surge/releases/download/Nightly/surge-xt-win64-NIGHTLY-2026-12-10-9493d3c-setup.exe",
-        "win64zip": "https://github.com/surge-synthesizer/surge/releases/download/Nightly/surge-xt-win64-NIGHTLY-2026-12-10-9493d3c-pluginsonly.zip"
+        "linux64": "https://github.com/surge-synthesizer/surge/releases/download/Nightly/surge-xt-linux-x64-NIGHTLY-2026-12-10-269b0c1.deb",
+        "macos": "https://github.com/surge-synthesizer/surge/releases/download/Nightly/surge-xt-macOS-NIGHTLY-2026-12-10-269b0c1.dmg",
+        "win64": "https://github.com/surge-synthesizer/surge/releases/download/Nightly/surge-xt-win64-NIGHTLY-2026-12-10-269b0c1-setup.exe",
+        "win64zip": "https://github.com/surge-synthesizer/surge/releases/download/Nightly/surge-xt-win64-NIGHTLY-2026-12-10-269b0c1-pluginsonly.zip"
     },
-    "version": "NIGHTLY-2026-12-10-9493d3c"
+    "version": "NIGHTLY-2026-12-10-269b0c1"
 }
