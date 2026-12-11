@@ -1,46 +1,46 @@
 {
-    "build_time": "2026-12-11T02:36:42.845602829",
+    "build_time": "2026-12-11T02:45:49.588149572",
     "data": {},
-    "latest_commit": "9cf4cfb",
+    "latest_commit": "4bf71e6",
     "name": "surge-xt",
     "project_repo": "https://github.com/surge-synthesizer/surge",
     "recent_commits": [
         {
-            "author": "Paul Walker",
-            "commit": "9cf4cfb",
-            "date": "2026-12-10T18:10:20-05:00",
-            "message": "Bound the last values restored from patches and sessions"
+            "author": "Mario Kruselj",
+            "commit": "4bf71e6",
+            "date": "2026-12-11T00:35:11+01:00",
+            "message": "Test an IR change followed by a Reverse change, in and out of cooldown"
         },
         {
-            "author": "EvilDragon",
-            "commit": "8aee315",
-            "date": "2026-12-11T00:28:14+01:00",
-            "message": "Fix help link for VKB layout menu (#8684)"
+            "author": "Mario Kruselj",
+            "commit": "ad223c2",
+            "date": "2026-12-09T14:51:09+01:00",
+            "message": "Snap convolution pre-delay to tenths of a second on Ctrl-drag"
         },
         {
-            "author": "Paul Walker",
-            "commit": "269b0c1",
-            "date": "2026-12-10T15:54:32-05:00",
-            "message": "Pick up the clang-cl fix for JUCE's PNG loader"
+            "author": "Mario Kruselj",
+            "commit": "77f652c",
+            "date": "2026-12-09T14:40:16+01:00",
+            "message": "Defer expensive parameter changes in the slider, not the DSP"
         },
         {
-            "author": "Paul Walker",
-            "commit": "1ef6f61",
-            "date": "2026-12-10T15:17:42-05:00",
-            "message": "Target Windows 10 in the Windows builds"
+            "author": "Mario Kruselj",
+            "commit": "81f7977",
+            "date": "2026-12-09T12:56:13+01:00",
+            "message": "Rebuild the convolution IR on slider release, rate limited and faded"
         },
         {
-            "author": "Paul Walker",
-            "commit": "7b5e05d",
-            "date": "2026-12-10T15:04:00-05:00",
-            "message": "Use JUCE's float display bounds where they exist"
+            "author": "Mario Kruselj",
+            "commit": "cc2a2de",
+            "date": "2026-12-09T12:39:25+01:00",
+            "message": "Keep the convolution tail block at least as large as the head block"
         }
     ],
     "releases": {
-        "linux64": "https://github.com/surge-synthesizer/surge/releases/download/Nightly/surge-xt-linux-x64-NIGHTLY-2026-12-11-9cf4cfb.deb",
-        "macos": "https://github.com/surge-synthesizer/surge/releases/download/Nightly/surge-xt-macOS-NIGHTLY-2026-12-11-9cf4cfb.dmg",
-        "win64": "https://github.com/surge-synthesizer/surge/releases/download/Nightly/surge-xt-win64-NIGHTLY-2026-12-11-9cf4cfb-setup.exe",
-        "win64zip": "https://github.com/surge-synthesizer/surge/releases/download/Nightly/surge-xt-win64-NIGHTLY-2026-12-11-9cf4cfb-pluginsonly.zip"
+        "linux64": "https://github.com/surge-synthesizer/surge/releases/download/Nightly/surge-xt-linux-x64-NIGHTLY-2026-12-11-4bf71e6.deb",
+        "macos": "https://github.com/surge-synthesizer/surge/releases/download/Nightly/surge-xt-macOS-NIGHTLY-2026-12-11-4bf71e6.dmg",
+        "win64": "https://github.com/surge-synthesizer/surge/releases/download/Nightly/surge-xt-win64-NIGHTLY-2026-12-11-4bf71e6-setup.exe",
+        "win64zip": "https://github.com/surge-synthesizer/surge/releases/download/Nightly/surge-xt-win64-NIGHTLY-2026-12-11-4bf71e6-pluginsonly.zip"
     },
-    "version": "NIGHTLY-2026-12-11-9cf4cfb"
+    "version": "NIGHTLY-2026-12-11-4bf71e6"
 }
